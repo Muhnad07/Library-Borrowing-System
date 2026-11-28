@@ -18,7 +18,14 @@ public class Main {
         mr.borrowBook(22, 6);
         mr.showInfo();
         System.out.println("*--------------------*");
-       //mr.borrowBook(10, -1);
+        //mr.payPenalty(-12);
+        try {
+            mr.payPenalty(-12);
+        } catch (IllegalArgumentException e) {
+            System.out.println("تم رفض عملية الدفع: " + e.getMessage());
+        }
+        System.out.println("*--------------------*");
+        //mr.borrowBook(10, -1);
         try {
             mr.borrowBook(10, -1);
         } catch (IllegalArgumentException e) {
